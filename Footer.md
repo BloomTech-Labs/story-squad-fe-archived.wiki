@@ -1,0 +1,1 @@
+This is Github Wiki for Front End of Story Squad Project.
