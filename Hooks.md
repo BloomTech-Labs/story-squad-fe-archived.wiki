@@ -10,5 +10,5 @@ Hook in React let you use state and other React features without writing a class
 
 ### useLocalStorage
 
-##### useLocalStorage hook is very useful in helping persists through a page refresh by sync state to local storage . Usage happens as user passes local storage key so that instead of the specified initial value, it can default to that value on page load .
+##### useLocalStorage hook is very useful in helping persists through a page refresh by sync state to local storage . Usage happens as user passes local storage key so that instead of the specified initial value, it can default to that value on page load. It's found in the folder structure here: src/app/hooks/local-storage
 
