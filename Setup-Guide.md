@@ -1,0 +1,1 @@
+This is where a detailed setup guide should go
