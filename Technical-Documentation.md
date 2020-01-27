@@ -14,3 +14,7 @@ Story Squad uses several custom React hooks; you'll find details of their usage 
 A breakdown of the front end data models used in the project. 
 
 ### [Pages](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Pages)
+An explanation of each page, its purpose, and the components it contains. 
+
+### [Utilities](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Util)
+An overview of utility functions.
