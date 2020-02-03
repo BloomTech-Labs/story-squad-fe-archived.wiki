@@ -37,7 +37,21 @@ Takes in an uploaded PDF from the admin, converts it to a base64 string, and sen
 ### pdf list (/list)
 _**located at**: src/app/components/admin-dashboard/pdf/list_
 
-Retrieves pdfs as base64 strings from the backend, converts them, and then creates a table so that the admin can select a pdf to view.
+Retrieves pdf info from the backend and creates a table so that the admin can select a pdf to view.
+
+## admin-sign-in
+Handles login functionality for site admins.
+
+### admin sign-n (/sign-in)
+_**located at**: src/app/components/admin-dashboard/pdf/list_
+
+Authenticates admin credentials and sets the token, then routes to the admin dashboard. 
+
+
+
+
+
+
 
 
 
