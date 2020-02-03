@@ -5,13 +5,13 @@ Listed below is each section, as well as a brief overview of the components it c
 ## admin-dashboard
 Components that control the admin's interactions with the app
 
-### accounts list
+### accounts list (/list)
 _**located at**: src/app/components/admin-dashboard/accounts/list_
 
 * Calls for a list of accounts
 * renders them in a table for admin account management.
 
-### item 
+### item (/item)
 _**located at**: src/app/components/admin-dashboard/cohort/list_
 
 * Fetches cohort data 
