@@ -21,26 +21,31 @@ _**located at**: src/app/components/admin-dashboard/cohort/list_
 ### cohort list (/list)
 _**located at**: src/app/components/admin-dashboard/cohort/list_
 
-* Takes in the above list items and renders them to a table. 
+* Takes in cohort list items
+* Renders them to a table. 
 
 ### edit cohort (/cohort)
 _**located at**: src/app/components/admin-dashboard/cohort/edit_
 
-Takes in data from the selected table row, and allows the admin to update the applicable cohort info. 
+* Takes in data from the selected table row
+* Allows the admin to update the applicable cohort info. 
 
 ### admin-navigation (/admin-navigation)
 _**located at**: src/app/components/admin-dashboard/navigation_
 
-Material UI drawer containing navigational links specific to the admin dashboard.
+* Material UI drawer containing navigational links specific to the admin dashboard.
 
 ### create pdf (/create)
 _**located at**: src/app/components/admin-dashboard/pdf/create_
-Takes in an uploaded PDF from the admin, converts it to a base64 string, and send it to the backend. 
+* Takes in an uploaded PDF from the admin
+* Converts it to a base64 string
+* Sends it to the backend. 
 
 ### pdf list (/list)
 _**located at**: src/app/components/admin-dashboard/pdf/list_
 
-Retrieves pdf info from the backend and creates a table so that the admin can select a pdf to view.
+* Retrieves pdf info from the backend
+* Creates a table so that the admin can select a pdf to view.
 
 ## admin-sign-in
 Handles login functionality for site admins.
@@ -48,16 +53,18 @@ Handles login functionality for site admins.
 ### admin sign-in (/sign-in)
 _**located at**: src/app/components/admin-dashboard/pdf/list_
 
-Authenticates admin credentials and sets the token, then routes to the admin dashboard. 
+* Authenticates admin credentials and sets the token
+* Routes to the admin dashboard. 
 
 ## child-dashboard
 Components that control what a child user can see and do on the site.
+
 ### entry form (/form)
 _**located at**: src/app/components/child-dashboard/creative-content-submission/form_
 
-Allows the child user to upload images of their submission as well as enter text, which is then sent to the backend to either create or update the corresponding weekly entry.
-
-Also allows the child to delete their entry.
+* Allows the child user to upload images of their submission as well as enter text
+*  sends input to the backend to either create or update the corresponding weekly entry.
+* Allows the child to delete their entry.
 
 
 
