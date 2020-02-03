@@ -84,6 +84,14 @@ _**located at**: src/app/components/child-dashboard/kid-progress_
 * Returns appropriate links for the child
 * Renders a dynamic progress bar
 
+### Welcome Card (/welcome-card)
+_**located at**: src/app/components/child-dashboard/welcome-card_
+* Renders a welcome message for the logged-in child user.
+
+
+
+
+
 
 
 
