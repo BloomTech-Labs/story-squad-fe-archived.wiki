@@ -16,11 +16,22 @@ React-App-Rewired was chosen in order to make QoL tweaks and performance improve
 ### Typescript
 While Typescript was new for most of the web team, we ultimately decided to stretch ourselves because of the many advantages it offered. The Story Squad code quickly grew in complexity beyond the scope of any of our previous Lambda projects; the strong typing and exceptional error handling provided by Typescript helped us to hunt bugs and keep the project on track.
 
-### Stripe and React Stripe Elements
+### Stripe & React Stripe Elements
 Stripe is a widely recognized, trusted payment processor. We chose to work with Stripe because it adds to the credibility of Story Squad while simultaneously allowing us to pass off responsibility for handling private data to a more secure platform. Stripe Elements, which is provided by Stripe, simplifies the integration process.
 
 ### Material UI
 Many of UX Designer Lauren Chandler's initial designs lined up well with the components available through Material UI. As such, the web team chose to incorporate the library and tweak where needed, rather than trying to reinvent the wheel. Material UI's clean, simple designs made it easy to create a professional look while still customizing to suit our audience.
+
+### JWT & BCrypt
+JSON Web Tokens are an industry-standard authentication solution. Paired with BCrypt for hashing passwords, this allows secure local password authentication without reliance on third-party solutions.
+
+### Axios
+Simple and familiar way to make calls. 
+
+### PDF.js
+Story Squad moved to PDF.js because it offers features like text highlighting, which will be useful when integrating read-along functionality in a future release. 
+
+
 
  
 
