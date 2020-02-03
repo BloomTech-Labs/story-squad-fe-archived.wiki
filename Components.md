@@ -66,6 +66,17 @@ _**located at**: src/app/components/child-dashboard/creative-content-submission/
 *  sends input to the backend to either create or update the corresponding weekly entry.
 * Allows the child to delete their entry.
 
+### activity list (/list)
+_**located at**: src/app/components/child-dashboard/creative-content-submission/list_
+* Creates a table for the current week's activities
+* Links to the relevant prompt and the entry form
+
+### current chapter (/current-chapter-link)
+
+
+
+
+
 
 
 
