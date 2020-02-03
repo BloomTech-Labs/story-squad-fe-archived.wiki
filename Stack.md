@@ -19,5 +19,8 @@ While Typescript was new for most of the web team, we ultimately decided to stre
 ### Stripe and React Stripe Elements
 Stripe is a widely recognized, trusted payment processor. We chose to work with Stripe because it adds to the credibility of Story Squad while simultaneously allowing us to pass off responsibility for handling private data to a more secure platform. Stripe Elements, which is provided by Stripe, simplifies the integration process.
 
+### Material UI
+Many of UX Designer Lauren Chandler's initial designs lined up well with the components available through Material UI. As such, the web team chose to incorporate the library and tweak where needed, rather than trying to reinvent the wheel. Material UI's clean, simple designs made it easy to create a professional look while still customizing to suit our audience.
+
  
 
