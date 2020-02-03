@@ -16,4 +16,8 @@ React-App-Rewired was chosen in order to make QoL tweaks and performance improve
 ### Typescript
 While Typescript was new for most of the web team, we ultimately decided to stretch ourselves because of the many advantages it offered. The Story Squad code quickly grew in complexity beyond the scope of any of our previous Lambda projects; the strong typing and exceptional error handling provided by Typescript helped us to hunt bugs and keep the project on track.
 
+### Stripe and React Stripe Elements
+Stripe is a widely recognized, trusted payment processor. We chose to work with Stripe because it adds to the credibility of Story Squad while simultaneously allowing us to pass off responsibility for handling private data to a more secure platform. Stripe Elements, which is provided by Stripe, simplifies the integration process.
+
+ 
 
