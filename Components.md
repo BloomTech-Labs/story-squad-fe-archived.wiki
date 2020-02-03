@@ -72,11 +72,13 @@ _**located at**: src/app/components/child-dashboard/creative-content-submission/
 * Links to the relevant prompt and the entry form
 
 ### current chapter (/current-chapter-link)
+_**located at**: src/app/components/child-dashboard/current-chapter-link_
 
 * Checks to see what week the child is on
 * Links to a PDF display of that chapter
 
 ### child's progress (/kid-progress)
+_**located at**: src/app/components/child-dashboard/kid-progress_
 
 * Checks the child's progress on each of the current weekly tasks
 * Returns appropriate links for the child
