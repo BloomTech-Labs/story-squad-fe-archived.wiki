@@ -25,8 +25,8 @@ Many of UX Designer Lauren Chandler's initial designs lined up well with the com
 ### JWT & BCrypt
 JSON Web Tokens are an industry-standard authentication solution. Paired with BCrypt for hashing passwords, this allows secure local password authentication without reliance on third-party solutions.
 
-### Axios
-Simple and familiar way to make calls. 
+### Axios & React Router
+Paired with React, these are staple libraries of the Lambda web stack. Chosen because they were simple, familiar, and facilitated the project goals.  
 
 ### PDF.js
 Story Squad moved to PDF.js because it offers features like text highlighting, which will be useful when integrating read-along functionality in a future release. 
