@@ -15,20 +15,34 @@ _**located at**: src/app/components/admin-dashboard/cohort/list_
 
 Fetches cohort data and renders it to a table row, with the option to delete or edit the cohort.
 
-### list
+### cohort list (/list)
 _**located at**: src/app/components/admin-dashboard/cohort/list_
 
 Takes in the above list items and renders them to a table. 
 
-### edit
+### edit cohort (/cohort)
 _**located at**: src/app/components/admin-dashboard/cohort/edit_
 
 Takes in data from the selected table row, and allows the admin to update the applicable cohort info. 
 
-### admin-navigation
+### admin-navigation (/admin-navigation)
 _**located at**: src/app/components/admin-dashboard/navigation_
 
 Material UI drawer containing navigational links specific to the admin dashboard.
+
+### create pdf (/create)
+_**located at**: src/app/components/admin-dashboard/pdf/create_
+Takes in an uploaded PDF from the admin, converts it to a base64 string, and send it to the backend. 
+
+### pdf list (/list)
+_**located at**: src/app/components/admin-dashboard/pdf/list_
+
+Retrieves pdfs as base64 strings from the backend, converts them, and then creates a table so that the admin can select a pdf to view.
+
+
+
+
+
 
 
 
