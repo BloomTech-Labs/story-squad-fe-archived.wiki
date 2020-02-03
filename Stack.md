@@ -4,3 +4,7 @@
 Story Squad is a single page react app written in Typescript. It incorporates a number of libraries such as Material UI, Stripe Elements, and more to function efficiently; below you'll find an explanation of our thought process for each added dependency. 
 
 A lot of time, effort, and research went into each decision, but Story Squad is an ever-evolving project, and as its needs change, so too might this list. The main purpose of this section is not to argue the benefits of one solution over another, but rather to explain the reasoning behind each decision for the benefit of the next wave of developers. 
+
+### React
+There were many reasons React was chosen for this project: it's at the core of the Lambda web program, so everyone on the initial project was familiar with it. It offers excellent performance, routing is simple, and it plays nicely with other libraries. The primary benefit, however, was the ability to build Story Squad as a _**Progressive Web App**_, or PWA. 
+Graig's initial vision for Story Squad was a mobile app, possibly built using React Native. After much discussion, it was decided that a PWA would better serve the program's needs. Not only did the lower learning curve make development quicker, building a PWA allows Story Squad to bypass the politics of app stores and focus on C
