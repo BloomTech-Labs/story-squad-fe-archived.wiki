@@ -31,6 +31,10 @@ Paired with React, these are staple libraries of the Lambda web stack. Chosen be
 ### PDF.js
 Story Squad moved to PDF.js because it offers features like text highlighting, which will be useful when integrating read-along functionality in a future release. 
 
+### Moment
+Used for parsing due dates and tracking children's progress across the competition week.
+
+
 
 
  
