@@ -28,8 +28,8 @@ JSON Web Tokens are an industry-standard authentication solution. Paired with BC
 ### Axios & React Router
 Paired with React, these are staple libraries of the Lambda web stack. Chosen because they were simple, familiar, and facilitated the project goals.  
 
-### PDF.js
-Story Squad moved to PDF.js because it offers features like text highlighting, which will be useful when integrating read-along functionality in a future release. 
+### React-PDF (currently modified PDF.js) 
+Story Squad currently uses a modified version of PDF.js, but will soon move to React-PDF for a number of reasons. React-PDF offers features like text highlighting, which will be useful when integrating read-along functionality in a future release. It also functions across a wider variety of browsers.  
 
 ### Moment
 Used for parsing due dates and tracking children's progress across the competition week.
