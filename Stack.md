@@ -34,6 +34,9 @@ Story Squad moved to PDF.js because it offers features like text highlighting, w
 ### Moment
 Used for parsing due dates and tracking children's progress across the competition week.
 
+### ESLint & Prettier
+By working with a shared set of formatting standards in VS Code, the team maintained uniformity and compatibility across our work. These tools also helped cut down on merge conflicts caused by formatting issues. 
+
 
 
 
