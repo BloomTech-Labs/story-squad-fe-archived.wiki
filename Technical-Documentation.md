@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Lambda-School-Labs/story-squad-fe/wiki)> [Technical Documentation](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Technical-Documentation/)
 
-### Why This Stack?
-Story Squad's front end is a React app written in typescript. It incorporates Material UI, Stripe Elements, and a number of other libraries in order to achieve its goals.  
+### [Why This Stack?](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Stack)
+A breakdown and explanation of the Story Squad tech stack. 
 
 ### [Components](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Components)
 
