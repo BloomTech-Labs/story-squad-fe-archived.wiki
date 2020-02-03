@@ -13,4 +13,7 @@ Graig's initial vision for Story Squad was a mobile app, possibly built using Re
 ### React-App-Rewired
 React-App-Rewired was chosen in order to make QoL tweaks and performance improvements to the project. By adjusting the BabelRC settings, we were able to reduce development size when importing from Material UI. We were also able to use an extended version of ESLint and address errors thrown when importing the PDF worker. 
 
+### Typescript
+While Typescript was new for most of the web team, we ultimately decided to stretch ourselves because of the many advantages it offered. The Story Squad code quickly grew in complexity beyond the scope of any of our previous Lambda projects; the strong typing and exceptional error handling provided by Typescript helped us to hunt bugs and keep the project on track.
+
 
