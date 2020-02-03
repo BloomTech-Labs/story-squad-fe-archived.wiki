@@ -7,4 +7,10 @@ A lot of time, effort, and research went into each decision, but Story Squad is 
 
 ### React
 There were many reasons React was chosen for this project: it's at the core of the Lambda web program, so everyone on the initial project was familiar with it. It offers excellent performance, routing is simple, and it plays nicely with other libraries. The primary benefit, however, was the ability to build Story Squad as a _**Progressive Web App**_, or PWA. 
-Graig's initial vision for Story Squad was a mobile app, possibly built using React Native. After much discussion, it was decided that a PWA would better serve the program's needs. Not only did the lower learning curve make development quicker, building a PWA allows Story Squad to bypass the politics of app stores and focus on C
+
+Graig's initial vision for Story Squad was a mobile app, possibly built using React Native. After much discussion, it was decided that a PWA would better serve the program's needs. Not only did the minimal learning curve make development quicker, building a PWA allows Story Squad to bypass the politics of app stores and their relationships with third-parties and instead focus on COPPA compliance.
+
+### React-App-Rewired
+React-App-Rewired was chosen in order to make QoL tweaks and performance improvements to the project. By adjusting the BabelRC settings, we were able to reduce development size when importing from Material UI. We were also able to use an extended version of ESLint and address errors thrown when importing the PDF worker. 
+
+
