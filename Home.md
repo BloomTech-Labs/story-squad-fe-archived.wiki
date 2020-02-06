@@ -16,7 +16,7 @@ Here you'll find detailed documentation of Story Squad's many moving parts. For 
 
 * [Setup Guide](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Setup-Guide)
 * [Technical Documentation](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Technical-Documentation)
-*[Known Issues](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Known-Issues)
+* [Known Issues](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Known-Issues)
 
 If you have any questions, please feel free to contact a team member.
 
