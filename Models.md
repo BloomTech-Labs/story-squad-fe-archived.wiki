@@ -1,12 +1,18 @@
-Models help architect an application with an event-driven approach to add behaviors to the methods.
+TypeScript interfaces that defines the properties and types for various objects/functions
 
-### Card:
-###### models for Stripe elements.
-### Child: 
-###### models for child account management.
-### Message: 
-###### models for Stripe elements.
-### User: 
-###### models for child account management.
-### Index: 
-###### models for Stripe Elements.
+### BeforeInstall
+model for PWA installation event and handling.
+### Card
+model for Stripe elements.
+### Child
+model for Cohort management.
+### Cohort
+model for Child account management.
+### Customer
+model for Stripe customer payment.
+### Message
+model for error handling.
+### Parent
+model for Parent account management.
+### Preferences
+model for Child account management.
