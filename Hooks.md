@@ -22,7 +22,7 @@ S - The state data interface for the form
 initial - The initial state of the form
 
 The return of this hook has four parts in an object:
- - `state` the current state of this forum
+ - `state` the current state of this form
  - `handleBoolChange()` a function intended to be used with a checkbox to update state on changes
  - `handleStringChange()` a function intended to be used with a input box to update state on changes
  - `handleFileChange()` a function intended to be used with a file input to update state on changes
