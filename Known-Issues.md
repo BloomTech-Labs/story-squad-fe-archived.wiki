@@ -1,4 +1,4 @@
-## [Home](https://github.com/Lambda-School-Labs/story-squad-fe/wiki)> [Technical Documentation](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Known-Issues/)
+## [Home](https://github.com/Lambda-School-Labs/story-squad-fe/wiki)> [Known Issues](https://github.com/Lambda-School-Labs/story-squad-fe/wiki/Known-Issues/)
 
 As of the end of Labs 19, these are the known issues which still need to be addressed:
 
