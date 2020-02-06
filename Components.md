@@ -71,12 +71,6 @@ _**located at**: src/app/components/child-dashboard/creative-content-submission/
 * Creates a table for the current week's activities
 * Links to the relevant prompt and the entry form
 
-### current chapter (/current-chapter-link.component.tsx)
-_**located at**: src/app/components/child-dashboard/current-chapter-link_
-
-* Checks to see what week the child is on
-* Links to a PDF display of that chapter
-
 ### child's progress (/kid-progress.component.tsx)
 _**located at**: src/app/components/child-dashboard/kid-progress_
 
