@@ -6,7 +6,8 @@ Story-squad uses Yarn, as per Lambda standard. Below you'll find a simple outlin
 
 **1. Clone repo**
 
-`git clone git@github.com:Lambda-School-Labs/story-squad-fe.git`
+`git clone https://github.com/Lambda-School-Labs/story-squad-fe.git`
+
 `cd story-squad-fe`
 
 **2. Install dependencies**
@@ -21,10 +22,10 @@ Story-squad uses Yarn, as per Lambda standard. Below you'll find a simple outlin
 
 **5. Run the application locally**
 
-`yarn start`
+`yarn dev`
 
 #### Other Available Scripts
 * build - creates a build of the application
-* start - runs the development server
+* dev - runs the development server
 * test - runs tests as defined in *.spec.ts files
 * lint - format and correct errors with prettier
