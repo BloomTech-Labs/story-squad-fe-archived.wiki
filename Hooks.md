@@ -17,7 +17,7 @@ The return of this hook has 5 parts in an array:
 
 ### useForm - A hook used to simplify the process of building forms
 
-S - The state data for the forum
+S - The state data interface for the forum
 
 initial - The initial state of the forum
 
