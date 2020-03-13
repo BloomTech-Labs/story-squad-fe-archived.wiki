@@ -18,9 +18,11 @@ Story-squad uses Yarn, as per Lambda standard. Below you'll find a simple outlin
 
 `yarn test`
 
-**4. Clone and download the [backend](https://github.com/Lambda-School-Labs/story-squad-be)**
+**4. Clone and download the [backend](https://github.com/Lambda-School-Labs/story-squad-be)**  
 
-**5. Run the application locally**
+**5. Follow [back end setup guide](https://github.com/Lambda-School-Labs/story-squad-be/wiki/Setup-Guide)**
+
+**6. Run the application locally**
 
 `yarn dev`
 
