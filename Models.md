@@ -14,5 +14,7 @@ model for Stripe customer payment.
 model for error handling.
 ### Parent
 model for Parent account management.
+### PointAllocation
+model for Child allocation of points for Stories and Illustrations.
 ### Preferences
 model for Child account management.
