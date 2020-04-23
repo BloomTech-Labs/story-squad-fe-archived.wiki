@@ -6,7 +6,7 @@ Listed below is each section, as well as a brief overview of the components it c
 Components that control the admin's interactions with the app
 
 ### add account (/add-account.component.tsx)
-_**located at**: src/app/components/admin-dashboard/accounts
+_**located at**: src/app/components/admin-dashboard/accounts_
 
 * Adds administrator or moderator account.
 
@@ -83,7 +83,7 @@ _**located at**: src/app/components/child-dashboard/creative-content-submission/
 _**located at**: src/app/components/child-dashboard/creative-content-submission/form_
 
 * Allows the child user to upload images of their submission as well as enter text
-*  sends input to the backend to either create or update the corresponding weekly entry
+* Sends input to the backend to either create or update the corresponding weekly entry
 * Allows the child to delete their entry
 
 ### ccs list (/list.component.tsx)
@@ -155,7 +155,7 @@ Components for parent dashboard, including: adding a child, navigation, stripe.
 ### card (/card/component.tsx)
 _**located at**: src/app/components/dashboard/child/card_
 
-*Renders component based on if child has already subscribed or not to either login or be pushed to subscribe page.
+* Renders component based on if child has already subscribed or not to either login or be pushed to subscribe page.
 
 ### create (/create.component.tsx)
 _**located at**: src/app/components/dashboard/child/create_
@@ -170,16 +170,31 @@ _**located at**: src/app/components/dashboard/child/edit_
 ### heading (/heading.component.tsx)
 _**located at**: src/app/components/dashboard/heading_
 
-* Renders dashboard menu items on parent dashboard.
+* Contains dashboard menu items on parent dashboard.
 
 ### navigation (/navigation.component.tsx)
 _**located at**: src/app/components/dashboard/navigation_
 
 * Contains navigational links and items for parent dashboard navigation side bar.
 
-## onboarding
-## pdf-display
-## point-allocation
-## policies
-## reusable-components
-## versus
+## onboarding (src/app/components/onboarding)
+* Components for parent sign up and sign-in. 
+
+### sign-in (/sign-in.component.tsx)
+_**located at**: src/app/components/onboarding_
+
+* Component to allow parent users to sign in
+* Redirect parent user to parent dashboard upon successful login.
+
+### sign-up (/sign-up.component.tsx)
+_**located at**: src/app/components/onboarding_
+
+* Component to allow parent users to sign up and send user data to backend for storage.
+* Contains links to privacy policy and ToS components.
+* Redirect parent user to parent dash upon successful registration.
+
+## pdf-display (src/app/components/pdf-display)
+## point-allocation (src/app/components/point-allocation)
+## policies (src/app/components/policies)
+## reusable-components (src/app/components/reusable-components)
+## versus (src/app/components/versus)
