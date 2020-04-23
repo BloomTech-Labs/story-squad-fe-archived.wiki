@@ -7,6 +7,7 @@ Components that control the admin's interactions with the app
 
 ### add account (/add-account.component.tsx)
 _**located at**: src/app/components/admin-dashboard/accounts
+
 * Adds administrator or moderator account.
 
 ### accounts list (/list.component.tsx)
@@ -41,6 +42,7 @@ _**located at**: src/app/components/admin-dashboard/navigation_
 
 ### create story pdf (/create.component.tsx)
 _**located at**: src/app/components/admin-dashboard/pdf/create_
+
 * Takes in an uploaded PDF from the admin
 * Converts it to a base64 string
 * Sends it to the backend. 
@@ -91,7 +93,7 @@ _**located at**: src/app/components/child-dashboard/creative-content-submission/
 * Links to the relevant prompt and the entry form
 
 
-###story-form (/story-form.component.tsx)
+### story-form (/story-form.component.tsx)
 _**located at**: src/app/components/child-dashboard/creative-content-submission/story-form_
 
 * Allows child users to submit story portion of CCS submissions.
@@ -120,7 +122,7 @@ _**located at**: src/app/components/child-dashboard/welcome-card_
 Component that controls the initial landing page for student upon login.
 
 ### child-home (/child-home.tsx)
-_**located at **: src/app/components/child-home_
+_**located at**: src/app/components/child-home_
 
 * Renders child-home component
 * Redirects child user to 'child-dashboard' upon _'accept the mission'_ click 
@@ -144,42 +146,40 @@ _**located at**: src/app/components/common/materialize-input_
 _**located at**: src/app/components/common/private-route_
 
 
+## dashboard (src/app/components/dashboard)
+Components for parent dashboard, including: adding a child, navigation, stripe.
 
+### child (src/app/components/dashboard/child)
+* Components for adding a child account, subscription, and edit child preferences
 
+### card (/card/component.tsx)
+_**located at**: src/app/components/dashboard/child/card_
 
+*Renders component based on if child has already subscribed or not to either login or be pushed to subscribe page.
 
+### create (/create.component.tsx)
+_**located at**: src/app/components/dashboard/child/create_
 
+* Allows parent user to create child account and have information be sent to backend for saving.
 
+### edit (/edit.component.tsx)
+_**located at**: src/app/components/dashboard/child/edit_
 
+* Allows parent to update preferences for child, as well as cancel membership.
 
+### heading (/heading.component.tsx)
+_**located at**: src/app/components/dashboard/heading_
 
+* Renders dashboard menu items on parent dashboard.
 
+### navigation (/navigation.component.tsx)
+_**located at**: src/app/components/dashboard/navigation_
 
+* Contains navigational links and items for parent dashboard navigation side bar.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## onboarding
+## pdf-display
+## point-allocation
+## policies
+## reusable-components
+## versus
