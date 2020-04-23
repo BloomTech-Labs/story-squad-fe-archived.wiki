@@ -1,9 +1,13 @@
 Story Squad's components are grouped in sections, indexed, then further subdivided into component folders which contain a single component and its test file. 
-
+cashed out look at all this 
 Listed below is each section, as well as a brief overview of the components it contains.
 
-## admin-dashboard
+## admin-dashboard (src/app/components/admin-dashboard)
 Components that control the admin's interactions with the app
+
+### add account (/add-account.component.tsx)
+_**located at**: src/app/components/admin-dashboard/accounts
+* Adds administrator or moderator account.
 
 ### accounts list (/list.component.tsx)
 _**located at**: src/app/components/admin-dashboard/accounts/list_
@@ -24,18 +28,18 @@ _**located at**: src/app/components/admin-dashboard/cohort/list_
 * Takes in cohort list items
 * Renders them to a table. 
 
-### edit cohort (/cohort.component.tsx)
+### edit cohort (/edit.component.tsx)
 _**located at**: src/app/components/admin-dashboard/cohort/edit_
 
 * Takes in data from the selected table row
 * Allows the admin to update the applicable cohort info. 
 
-### admin-navigation (/admin-navigation.component.tsx)
+### navigation (/admin-navigation.component.tsx)
 _**located at**: src/app/components/admin-dashboard/navigation_
 
 * Material UI drawer containing navigational links specific to the admin dashboard.
 
-### create pdf (/create.component.tsx)
+### create story pdf (/create.component.tsx)
 _**located at**: src/app/components/admin-dashboard/pdf/create_
 * Takes in an uploaded PDF from the admin
 * Converts it to a base64 string
@@ -47,40 +51,79 @@ _**located at**: src/app/components/admin-dashboard/pdf/list_
 * Retrieves pdf info from the backend
 * Creates a table so that the admin can select a pdf to view.
 
-## admin-sign-in
-Handles login functionality for site admins.
+## admin-onboarding (src/app/components/admin-onboarding)
+Handles login and sign up functionality for site admins.
+
+### admin sign-up (/sign-up.component.tsx)
+_**located at**: src/app/components/admin-onboarding/sign-up_
+
+* Stores email/password in DB
+* Sets and stores token
+* Routes to admin dashboard
 
 ### admin sign-in (/sign-in.component.tsx)
-_**located at**: src/app/components/admin-dashboard/pdf/list_
+_**located at**: src/app/components/admin-onboarding/sign-in_
 
 * Authenticates admin credentials and sets the token
 * Routes to the admin dashboard. 
 
 ## child-dashboard
-Components that control what a child user can see and do on the site.
+Components that control creative content submissions and team pairing for child users.
 
-### entry form (/form.component.tsx)
+### drawing-form (/drawing-form.component.tsx)
+_**located at**: src/app/components/child-dashboard/creative-content-submission/drawing-form_
+
+* Allows child users to submit drawing portion of CCS submissions.
+* Saves child's drawings to backend DB
+* Routes child to kids-dash upon successful submission
+
+### ccs entry form (/form.component.tsx)
 _**located at**: src/app/components/child-dashboard/creative-content-submission/form_
 
 * Allows the child user to upload images of their submission as well as enter text
 *  sends input to the backend to either create or update the corresponding weekly entry
 * Allows the child to delete their entry
 
-### activity list (/list.component.tsx)
+### ccs list (/list.component.tsx)
 _**located at**: src/app/components/child-dashboard/creative-content-submission/list_
+
 * Creates a table for the current week's activities
 * Links to the relevant prompt and the entry form
 
-### child's progress (/kid-progress.component.tsx)
+
+###story-form (/story-form.component.tsx)
+_**located at**: src/app/components/child-dashboard/creative-content-submission/story-form_
+
+* Allows child users to submit story portion of CCS submissions.
+* Saves child's story to backend DB
+* Routes child to kids-dash upon successful submission
+
+### kids's progress (/kid-progress.component.tsx)
 _**located at**: src/app/components/child-dashboard/kid-progress_
 
 * Checks the child's progress on each of the current weekly tasks
 * Returns appropriate links for the child
-* Renders a dynamic progress bar
+* Renders a dynamic progress button
+* Renders dynamic checkboxes based on child's progress
 
-### Welcome Card (/welcome-card.component.tsx)
+### team-join (/team-join.component.tsx)
+_**located at**: src/app/components/child-dashboard/team-join_
+
+* Renders page for student to see teammate paired up with for first round of scoring and continue to point allocation page
+
+### welcome card (/welcome-card.component.tsx)
 _**located at**: src/app/components/child-dashboard/welcome-card_
+
 * Renders a welcome message for the logged-in child user.
+
+## child-home (src/app/components/child-home)
+Component that controls the initial landing page for student upon login.
+
+### child-home (/child-home.tsx)
+_**located at **: src/app/components/child-home_
+
+* Renders child-home component
+* Redirects child user to 'child-dashboard' upon _'accept the mission'_ click 
 
 ## common
 Components used in multiple places throughout the app, rather than in a specific section. 
