@@ -14,9 +14,6 @@ The user interaction for uploading submissions does not properly handle file num
 ## DS Integration
 Currently, DS integration is found on the 'standard branch' of the DS repo; there needs to eventually be a master branch for proper integration.
 
-## Seeding
-There is not currently seeding for the backend.
-
 ## Admin Token
 The token access for the admin dashboard needs to have its privileges adjusted. 
 
