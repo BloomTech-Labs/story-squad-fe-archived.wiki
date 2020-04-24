@@ -178,7 +178,7 @@ _**located at**: src/app/components/dashboard/navigation_
 * Contains navigational links and items for parent dashboard navigation side bar.
 
 ## onboarding (src/app/components/onboarding)
-* Components for parent sign up and sign-in. 
+Components for parent sign up and sign-in. 
 
 ### sign-in (/sign-in.component.tsx)
 _**located at**: src/app/components/onboarding_
@@ -194,8 +194,7 @@ _**located at**: src/app/components/onboarding_
 * Redirect parent user to parent dash upon successful registration.
 
 ## pdf-display (src/app/components/pdf-display)
-
-* Component for retrieving pdf story info from the backend to display to child users.
+Component for retrieving pdf story info from the backend to display to child users.
 
 ### pdf-display (/pdf-display.component.tsx)
 _**located at**: src/app/components/pdf-display_
@@ -203,8 +202,7 @@ _**located at**: src/app/components/pdf-display_
 *Component for retrieving pdf story from backend to display to child users.
 
 ## point-allocation (src/app/components/point-allocation-dashboard)
-
-* Handles components for allocation of points between child user and teammate's(another child user) CCS submission.
+Handles components for allocation of points between child user and teammate's(another child user) CCS submission.
 
 ### header (/header.component.tsx)
 _**located at**: src/app/components/point-allocation-dashboard_
@@ -227,8 +225,7 @@ _**located at**: src/app/components/point-allocation-dashboard_
 * Re-directs child user to versus component if points have already been allocated and store in backend
 
 ## policies (src/app/components/policies)
-
-*Holds privacy and terms of service components for users
+Holds privacy and terms of service components for users
 
 ### privacy-policy (/privacy-policy.component.tsx)
 _**located at**: src/app/components/policies_
@@ -241,8 +238,7 @@ _**located at**: src/app/component/policies_
 * Holds terms of service component with mapping over each paragraph and Drawer component from Material UI.
 
 ## reusable-components (src/app/components/reusable-components)
-
-* Holds reusable components for entire app such as menu button and child header
+Holds reusable components for entire app such as menu button and child header
 
 ### kid-header (/kid-header.tsx)
 _**located at**: src/app/components/reusable-components/kid-header_
@@ -256,8 +252,7 @@ _**located at**: src/app/components/reusable-components/menu-button_
 * Redirects user based on option selected.
 
 ## versus (src/app/components/versus)
-
-* Holds components for child user CCS battles after team point allocation has been completed.
+Holds components for child user CCS battles after team point allocation has been completed.
 
 ### modals (/subDisplay.component.tsx)
 _**located at**: src/app/components/versus/modals_
