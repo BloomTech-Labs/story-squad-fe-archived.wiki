@@ -69,7 +69,7 @@ _**located at**: src/app/components/admin-onboarding/sign-in_
 * Authenticates admin credentials and sets the token
 * Routes to the admin dashboard. 
 
-## child-dashboard
+## child-dashboard (src/app/components/child-dashboard)
 Components that control creative content submissions and team pairing for child users.
 
 ### drawing-form (/drawing-form.component.tsx)
@@ -127,7 +127,7 @@ _**located at**: src/app/components/child-home_
 * Renders child-home component
 * Redirects child user to 'child-dashboard' upon _'accept the mission'_ click 
 
-## common
+## common (src/app/components/common)
 Components used in multiple places throughout the app, rather than in a specific section. 
 
 ### error handler (/error-handler.component.tsx)
