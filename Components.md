@@ -194,7 +194,87 @@ _**located at**: src/app/components/onboarding_
 * Redirect parent user to parent dash upon successful registration.
 
 ## pdf-display (src/app/components/pdf-display)
-## point-allocation (src/app/components/point-allocation)
+
+* Component for retrieving pdf story info from the backend to display to child users.
+
+### pdf-display (/pdf-display.component.tsx)
+_**located at**: src/app/components/pdf-display_
+
+*Component for retrieving pdf story from backend to display to child users.
+
+## point-allocation (src/app/components/point-allocation-dashboard)
+
+* Handles components for allocation of points between child user and teammate's(another child user) CCS submission.
+
+### header (/header.component.tsx)
+_**located at**: src/app/components/point-allocation-dashboard_
+
+* Header component for point-allocation page
+* Remaining points rendered in header based on child user allocation.
+
+### modals (/submissionDisplay.component.tsx)
+_**located at**: src/app/components/point-allocation-dashboard/modals_
+
+* Material UI based component for controlling CCS preview styling
+* Validates point allocations are at least 10, and no more than 70 per CCS
+* Opens full size view of CCS submissions on click
+
+### point-allocation (/point-allocation-dashboard.tsx)
+_**located at**: src/app/components/point-allocation-dashboard_
+
+* Holds child user and teammate match data including submissions and points allocation state
+* Holds modals for CCS display
+* Re-directs child user to versus component if points have already been allocated and store in backend
+
 ## policies (src/app/components/policies)
+
+*Holds privacy and terms of service components for users
+
+### privacy-policy (/privacy-policy.component.tsx)
+_**located at**: src/app/components/policies_
+
+* Holds privacy policy component with mapping over each paragraph and Drawer component from Material UI.
+
+### tos (/tos.component.tsx)
+_**located at**: src/app/component/policies_
+
+* Holds terms of service component with mapping over each paragraph and Drawer component from Material UI.
+
 ## reusable-components (src/app/components/reusable-components)
+
+* Holds reusable components for entire app such as menu button and child header
+
+### kid-header (/kid-header.tsx)
+_**located at**: src/app/components/reusable-components/kid-header_
+
+* Reusable header component for child users
+
+### menu-button (/menu-button.tsx)
+_**located at**: src/app/components/reusable-components/menu-button_
+
+* Reusable menu button component for child users. 
+* Redirects user based on option selected.
+
 ## versus (src/app/components/versus)
+
+* Holds components for child user CCS battles after team point allocation has been completed.
+
+### modals (/subDisplay.component.tsx)
+_**located at**: src/app/components/versus/modals_
+
+* Reusable Material UI based component for controlling CCS preview styling
+* Conditional rendering for full size view based on story page amount
+* Opens full size view of CCS submissions on click
+
+### versusSubComponents (src/app/components/versus/versusSubComponents)
+_**located at**: src/app/components/versus_
+
+* Holds sub components for versus page
+* versusButton component for back and next buttons rendering
+* versusRound component for conditional style rendering for child user team and opponent team 
+
+### versus component (/versus.component.tsx)
+_**located at**: src/app/components/versus_
+
+* Holds all versus sub components for child user and teammate matchup against other child users
+
